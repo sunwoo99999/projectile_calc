@@ -1,94 +1,94 @@
-# 🚀 투사체 운동 계산기
+# 🚀 Projectile Motion Calculator
 
-물리학의 투사체 운동 공식을 기반으로 투사체의 궤적을 계산하고 시각화하는 Gradio 웹 애플리케이션입니다.
+Gradio is a web application that calculates and visualizes projectile trajectories based on physics' projectile motion formulas using vibe coding.
 
-## 📊 기능
+## 📊 Features
 
-- **실시간 궤적 계산**: 초기 속도와 발사각에 따른 투사체 궤적 시각화
-- **상세한 분석**: 비행시간, 사거리, 최대높이 자동 계산
-- **다중 그래프**: 궤적, 높이-시간, 거리-시간, 속도 성분 그래프 제공
-- **예시 설정**: 축구공, 대포알, 농구공 등 미리 설정된 예시
-- **상호작용**: 실시간 파라미터 조정 및 결과 확인
+- **Real-time trajectory calculation**: Visualize projectile trajectories based on initial velocity and launch angle
+- **Detailed analysis**: Automatically calculate flight time, range, and maximum height
+- **Multiple graphs**: Provides trajectory, height-time, distance-time, and velocity component graphs
+- **Example settings**: Pre-configured examples such as soccer balls, cannonballs, and basketballs
+- **Interaction**: Real-time parameter adjustment and result verification
 
-## 🔬 물리학 공식
+## 🔬 Physics formulas
 
-### 위치 방정식
-- x = ut cos θ (수평 위치)
-- y = ut sin θ - ½gt² (수직 위치)
+### Position equation
+- x = ut cos θ (horizontal position)
+- y = ut sin θ - ½gt² (vertical position)
 
-### 궤도 방정식
+### Orbit equation
 - y = x tan θ - g/(2u² cos² θ) × x²
 
-### 주요 계산값
-- **비행 시간**: T = 2u sin θ / g
-- **사거리**: R = u² sin 2θ / g
-- **최대 높이**: H = u² sin² θ / (2g)
+### Key calculated values
+- **Flight time**: T = 2u sin θ / g
+- **Range**: R = u² sin 2θ / g
+- **Maximum Height**: H = u² sin² θ / (2g)
 
-여기서:
-- u: 초기 속도 (m/s)
-- θ: 발사각 (도)
-- g: 중력가속도 (m/s²)
-- t: 시간 (s)
+Where:
+- u: Initial velocity (m/s)
+- θ: Launch angle (degrees)
+- g: Gravitational acceleration (m/s²)
+- t: Time (s)
 
-## 🛠️ 설치 및 실행
+## 🛠️ Installation and Running
 
-### 1. 필요한 패키지 설치
+### 1. Install required packages
 ```bash
 pip install -r requirements.txt
 ```
 
-### 2. 애플리케이션 실행
+### 2. Run the application
 ```bash
 python run_app.py
 ```
 
-### 3. 웹 브라우저에서 접속
-- 자동으로 브라우저가 열리거나
-- http://localhost:7860 에 접속
+### 3. Access from a web browser
+- The browser will open automatically, or
+- Access http://localhost:7860
 
-## 📝 사용법
+## 📝 Usage
 
-1. **초기 속도**: 1-100 m/s 범위에서 설정
-2. **발사각**: 1-89도 범위에서 설정
-3. **중력가속도**: 기본값 9.81 m/s² (지구 중력)
-4. **계산하기** 버튼 클릭 또는 실시간 업데이트
-5. **예시 설정** 버튼으로 미리 정의된 시나리오 테스트
+1. **Initial velocity**: Set from 1-100 m/s
+2. **Launch angle**: Set from 1-89 degrees
+3. **Gravitational acceleration**: Default is 9.81 m/s² (Earth gravity)
+4. Click the **Calculate** button or update in real time.
+5. Test predefined scenarios with the **Set Example** button.
 
-## 📈 출력 그래프
+## 📈 Output Graph
 
-1. **투사체 궤적**: 시간 기준 궤적과 궤도방정식 궤적 비교
-2. **높이 vs 시간**: 시간에 따른 높이 변화
-3. **수평거리 vs 시간**: 시간에 따른 수평 이동거리
-4. **주요 지점 표시**: 최대 높이점과 사거리점 하이라이트
+1. **Projectile Trajectory**: Compare the time-based trajectory with the orbital equation trajectory.
+2. **Height vs. Time**: Height change over time.
+3. **Horizontal Distance vs. Time**: Horizontal distance traveled over time.
+4. **Mark Key Points**: Highlight the maximum height and range points.
 
-## 🎯 예시 시나리오
+## 🎯 Example Scenarios
 
-- **축구공 킥**: 초기속도 15m/s, 발사각 30°
-- **대포알**: 초기속도 50m/s, 발사각 45°
-- **농구 슛**: 초기속도 8m/s, 발사각 60°
+- **Soccer Kick**: Initial speed 15 m/s, launch angle 30°
+- **Cannonball**: Initial speed 50 m/s, launch angle 45°
+- **Basketball Shot**: Initial speed 8 m/s, launch angle 60°
 
-## 📚 기술 스택
+## 📚 Technology Stack
 
-- **Python**: 메인 프로그래밍 언어
-- **Gradio**: 웹 인터페이스 프레임워크
-- **NumPy**: 수치 계산
-- **Plotly**: 인터랙티브 그래프 생성
-- **Matplotlib**: 그래프 지원
+- **Python**: Main programming language
+- **Gradio**: Web interface framework
+- **NumPy**: Numerical calculations
+- **Plotly**: Interactive Graph Generation
+- **Matplotlib**: Graph Support
 
-## 🔍 파일 구조
+## 🔍 File Structure
 
 ```
 vibe_calc/
-├── projectile_motion.py    # 메인 계산 및 UI 로직
-├── run_app.py             # 애플리케이션 실행 스크립트
-├── requirements.txt       # 필요한 패키지 목록
-└── README.md             # 이 파일
+├── projectile_motion.py # Main calculation and UI logic
+├── run_app.py # Application launch script
+├── requirements.txt # List of required packages
+└── README.md # This file
 ```
 
-## 🤝 기여
+## 🤝 Contribute
 
-이 프로젝트는 교육용 목적으로 만들어졌습니다. 개선사항이나 버그 리포트는 언제든 환영합니다!
+This project was created for educational purposes. Improvements and bug reports are always welcome!
 
-## 📄 라이선스
+## 📄 License
 
-MIT License - 자유롭게 사용, 수정, 배포 가능합니다.
+MIT License - Free to use, modify, and distribute.
